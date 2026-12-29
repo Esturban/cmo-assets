@@ -1,4 +1,4 @@
-# ev-assets
+# cmo-assets
 
 Public, hotlink-safe host for social post images.
 
